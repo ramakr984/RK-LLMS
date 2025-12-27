@@ -1,0 +1,8 @@
+flask
+google-generativeai
+openai
+anthropic
+Pillow
+pyttsx3
+SpeechRecognition
+pyaudio
